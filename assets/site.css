@@ -9,7 +9,7 @@
 @import url("./base.css");
 
 :root { --wrap: 1240px; --measure: 66ch; }
-html { scroll-behavior: auto; }
+html { scroll-behavior: smooth; }
 body { font-family: var(--font-body); }
 a { text-decoration-thickness: 1px; text-underline-offset: .18em; }
 img { max-width: 100%; display: block; }
